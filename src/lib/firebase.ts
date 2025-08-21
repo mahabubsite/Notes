@@ -4,12 +4,12 @@ import { getFirestore, collection, doc, setDoc, getDoc, getDocs, query, where, o
 import { getStorage, ref, uploadBytes, getDownloadURL } from 'firebase/storage';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBWkrpFiWLUzyIFFIQjAQz1mK8mj3g9wHg",
-  authDomain: "notes-cd613.firebaseapp.com",
-  projectId: "notes-cd613",
-  storageBucket: "notes-cd613.firebasestorage.app",
-  messagingSenderId: "437033704079",
-  appId: "1:437033704079:web:f2b044251e2a0ea9cc6efa"
+  apiKey: "Your Firebase Api Key",
+  authDomain: "domain.firebaseapp.com",
+  projectId: "your project id",
+  storageBucket: "domain.firebasestorage.app",
+  messagingSenderId: "00000000000",
+  appId: "app id"
 };
 
 // Initialize Firebase
